@@ -7,4 +7,8 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'forms_1';
+
+  genderArr=['Female','Male','others'];
+
+  courseArr=["javascript","typescript","angular","rxjs","express"]
 }
